@@ -2,7 +2,7 @@
 <p id="m">Even geduld, je wordt teruggestuurd naar het dashboard op je pc...</p>
 <script>
 // Stuurt het antwoord van TikTok (code en state) door naar het dashboard dat op jouw eigen pc draait.
-location.replace("http://localhost:8766/" + location.search);
+location.replace("http://127.0.0.1:8766/" + location.search);
 setTimeout(function(){ document.getElementById("m").textContent =
   "Lukt het doorsturen niet? Open het dashboard op de NUC zelf en probeer opnieuw te koppelen."; }, 5000);
 </script></body></html>
